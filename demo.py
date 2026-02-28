@@ -1,2 +1,2 @@
 demo = ("kishu","krishna")
-  print(demo)
+print(demo)
